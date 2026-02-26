@@ -1,0 +1,68 @@
+[
+  {
+    "bookSourceUrl": "https://example.com/source1",
+    "bookSourceName": "测试书源",
+    "bookSourceGroup": "测试",
+    "bookSourceType": 0,
+    "bookSourceComment": "这是一个测试书源",
+    "enabled": true,
+    "enabledExplore": true,
+    "customOrder": 1,
+    "lastUpdateTime": 1700000000000,
+    "respondTime": 180000,
+    "weight": 10,
+    "concurrentRate": "1/1000",
+    "header": "{\"User-Agent\":\"Mozilla/5.0\"}",
+    "enabledCookieJar": true,
+    "searchUrl": "https://example.com/search?q={{key}}&page={{page}}",
+    "exploreUrl": "最新::https://example.com/latest\n排行::https://example.com/rank",
+    "ruleSearch": {
+      "bookList": "div.book-list > div.item",
+      "name": "h3.title@text",
+      "author": "span.author@text",
+      "intro": "p.intro@text",
+      "kind": "span.kind@text",
+      "lastChapter": "span.last@text",
+      "bookUrl": "a@href",
+      "coverUrl": "img@src",
+      "wordCount": "span.words@text"
+    },
+    "ruleExplore": {
+      "bookList": "div.explore-list > div.item",
+      "name": "h3@text",
+      "author": "span.author@text",
+      "bookUrl": "a@href",
+      "coverUrl": "img@src"
+    },
+    "ruleBookInfo": {
+      "init": "",
+      "name": "h1.book-name@text",
+      "author": "span.author@text",
+      "intro": "div.intro@html",
+      "kind": "span.tags@text",
+      "lastChapter": "span.last-chapter@text",
+      "coverUrl": "img.cover@src",
+      "tocUrl": "a.toc-link@href",
+      "wordCount": "span.word-count@text"
+    },
+    "ruleToc": {
+      "chapterList": "ul.chapter-list > li",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href",
+      "nextTocUrl": "a.next-page@href"
+    },
+    "ruleContent": {
+      "content": "div.content@html",
+      "nextContentUrl": "a.next-page@href",
+      "replaceRegex": "广告##"
+    }
+  },
+  {
+    "bookSourceUrl": "https://example.com/source2",
+    "bookSourceName": "String Rule Source",
+    "bookSourceType": 0,
+    "enabled": true,
+    "searchUrl": "https://example.com/s?q={{key}}",
+    "ruleSearch": "{\"bookList\":\"$.data[*]\",\"name\":\"$.name\",\"author\":\"$.author\",\"bookUrl\":\"$.url\"}"
+  }
+]

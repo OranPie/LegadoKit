@@ -1,0 +1,22 @@
+{
+    "sourceUrl": "https://example.com/rss",
+    "sourceName": "测试RSS源",
+    "sourceIcon": "https://example.com/icon.png",
+    "sourceGroup": "新闻",
+    "enabled": true,
+    "sortUrl": "科技::https://example.com/rss/tech\n体育::https://example.com/rss/sport",
+    "singleUrl": false,
+    "articleStyle": 0,
+    "ruleArticles": "div.article-list > div.item",
+    "ruleNextPage": "a.next@href",
+    "ruleTitle": "h2@text",
+    "rulePubDate": "span.date@text",
+    "ruleDescription": "p.desc@text",
+    "ruleImage": "img@src",
+    "ruleLink": "a@href",
+    "ruleContent": "div.content@html",
+    "enableJs": true,
+    "loadWithBaseUrl": true,
+    "lastUpdateTime": 1700000000000,
+    "customOrder": 0
+}
